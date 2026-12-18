@@ -10,6 +10,7 @@
 <body>
   <header class="topbar">
     <div class="container">
+      <nav aria-label="언어"><a href="./" data-language="ko" lang="ko">한국어</a> · <a href="./en/" data-language="en" lang="en" hreflang="en">English</a></nav>
       <h1 class="site-title">공간 컴퓨팅: XR 인터랙션 디자인</h1>
       <p class="tagline1"><a href="https://dongyoonpark.com" target="_blank">박동윤</a> 저 - 현 메타 Reality Labs, 전 마이크로소프트 HoloLens 디자인팀</p>
       <p class="tagline2">책에서 소개된 내용의 이해를 돕기 위한 영상 및 유용한 리소스 모음</p>
@@ -334,5 +335,6 @@
       }
     });
   </script>
+<script>document.querySelectorAll("[data-language]").forEach(link => link.addEventListener("click", () => { try { localStorage.setItem("spatial-language", link.dataset.language); } catch {} }));</script>
 </body>
 </html>

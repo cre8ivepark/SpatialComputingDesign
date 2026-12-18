@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive 3D Demos | Spatial Computing</title><link rel="stylesheet" href="../styles.css"></head>
+<body>
+<header class="topbar"><div class="container"><nav aria-label="Language"><a href="../" lang="ko" hreflang="ko" data-language="ko">한국어</a> · <a href="./" hreflang="en" data-language="en">English</a></nav><h1 class="site-title">Spatial Computing</h1><p class="tagline2">Explore spatial interaction concepts from the book in interactive 3D.</p></div></header>
+<main class="container"><section class="section"><h2 class="section-heading">Interactive 3D Demos</h2><div class="tiles">
+<a class="tile viewer-tile" href="./angular-scaling.html"><div class="thumb viewer-thumb viewer-thumb-angular" aria-hidden="true"></div><div class="tile-title">Angular Scaling</div></a>
+<a class="tile viewer-tile" href="./head-tracking.html"><div class="thumb viewer-thumb viewer-thumb-tracking" aria-hidden="true"></div><div class="tile-title">Head-Locked UI vs. Leashed UI</div></a>
+<a class="tile viewer-tile" href="./billboarding.html"><div class="thumb viewer-thumb viewer-thumb-billboarding" aria-hidden="true"></div><div class="tile-title">Billboarding</div></a>
+<a class="tile viewer-tile" href="./near-far-interaction.html"><div class="thumb viewer-thumb viewer-thumb-near-far" aria-hidden="true"></div><div class="tile-title">Near and Far Interaction</div></a>
+<a class="tile viewer-tile" href="./surface-magnetism.html"><div class="thumb viewer-thumb viewer-thumb-surface-magnetism" aria-hidden="true"></div><div class="tile-title">Surface Magnetism</div></a>
+<a class="tile viewer-tile" href="./tag-along.html"><div class="thumb viewer-thumb viewer-thumb-tag-along" aria-hidden="true"></div><div class="tile-title">Tag-Along</div></a>
+</div></section></main><script>document.querySelectorAll("[data-language]").forEach(link => link.addEventListener("click", () => { try { localStorage.setItem("spatial-language", link.dataset.language); } catch {} }));</script></body></html>
