@@ -1,13 +1,340 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Interactive 3D Demos | Spatial Computing</title><link rel="stylesheet" href="../styles.css"></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spatial Computing: XR Interaction Design</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <meta name="description" content="Curated links for Spatial Computing Design — videos, tools, docs, and authors' projects." />
+</head>
 <body>
-<header class="topbar"><div class="container"><nav aria-label="Language"><a href="../" lang="ko" hreflang="ko" data-language="ko">한국어</a> · <a href="./" hreflang="en" data-language="en">English</a></nav><h1 class="site-title">Spatial Computing</h1><p class="tagline2">Explore spatial interaction concepts from the book in interactive 3D.</p></div></header>
-<main class="container"><section class="section"><h2 class="section-heading">Interactive 3D Demos</h2><div class="tiles">
-<a class="tile viewer-tile" href="./angular-scaling.html"><div class="thumb viewer-thumb viewer-thumb-angular" aria-hidden="true"></div><div class="tile-title">Angular Scaling</div></a>
-<a class="tile viewer-tile" href="./head-tracking.html"><div class="thumb viewer-thumb viewer-thumb-tracking" aria-hidden="true"></div><div class="tile-title">Head-Locked UI vs. Leashed UI</div></a>
-<a class="tile viewer-tile" href="./billboarding.html"><div class="thumb viewer-thumb viewer-thumb-billboarding" aria-hidden="true"></div><div class="tile-title">Billboarding</div></a>
-<a class="tile viewer-tile" href="./near-far-interaction.html"><div class="thumb viewer-thumb viewer-thumb-near-far" aria-hidden="true"></div><div class="tile-title">Near and Far Interaction</div></a>
-<a class="tile viewer-tile" href="./surface-magnetism.html"><div class="thumb viewer-thumb viewer-thumb-surface-magnetism" aria-hidden="true"></div><div class="tile-title">Surface Magnetism</div></a>
-<a class="tile viewer-tile" href="./tag-along.html"><div class="thumb viewer-thumb viewer-thumb-tag-along" aria-hidden="true"></div><div class="tile-title">Tag-Along</div></a>
-</div></section></main><script>document.querySelectorAll("[data-language]").forEach(link => link.addEventListener("click", () => { try { localStorage.setItem("spatial-language", link.dataset.language); } catch {} }));</script></body></html>
+  <header class="topbar">
+    <div class="container">
+      <nav aria-label="Language"><a href="../" data-language="ko" lang="ko">한국어</a> · <a href="./" data-language="en" lang="en" hreflang="en">English</a></nav>
+      <h1 class="site-title">Spatial Computing: XR Interaction Design</h1>
+      <p class="tagline1"><a href="https://dongyoonpark.com" target="_blank">Dong Yoon Park</a> · Meta Reality Labs, formerly on the Microsoft HoloLens Design Team</p>
+      <p class="tagline2">Videos and resources to help you explore the concepts in the book.</p>
+      <div class="book-links" aria-label="Book purchase links">
+        <span>Buy the Korean edition</span>
+        <a href="https://product.kyobobook.co.kr/detail/S000220279645" target="_blank" rel="noopener">Kyobo Book Centre</a>
+        <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=395974447" target="_blank" rel="noopener">Aladin</a>
+        <a href="https://www.yes24.com/product/goods/192123866" target="_blank" rel="noopener">YES24</a>
+        <a href="https://www.acornpub.co.kr/book/9791161759845" target="_blank" rel="noopener">Acorn Publishing</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section interactive-section" aria-labelledby="interactive-viewer-heading">
+      <div class="container">
+        <h2 class="section-heading" id="interactive-viewer-heading">Interactive 3D Demos</h2>
+        <p class="section-sub">Explore spatial interaction concepts from the book in interactive 3D.</p>
+      </div>
+
+      <div class="container">
+        <div class="tiles">
+          <a class="tile viewer-tile" href="./angular-scaling.html" data-viewer-title="Angular Scaling">
+            <div class="thumb viewer-thumb viewer-thumb-angular" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Angular Scaling</div>
+          </a>
+          <a class="tile viewer-tile" href="./head-tracking.html" data-viewer-title="Head-locked UI vs Leashed UI">
+            <div class="thumb viewer-thumb viewer-thumb-tracking" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Head-locked UI vs Leashed UI</div>
+          </a>
+          <a class="tile viewer-tile" href="./billboarding.html" data-viewer-title="Billboarding">
+            <div class="thumb viewer-thumb viewer-thumb-billboarding" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Billboarding</div>
+          </a>
+          <a class="tile viewer-tile" href="./near-far-interaction.html" data-viewer-title="Near and Far Interaction">
+            <div class="thumb viewer-thumb viewer-thumb-near-far" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Near and Far Interaction</div>
+          </a>
+          <a class="tile viewer-tile" href="./surface-magnetism.html" data-viewer-title="Surface Magnetism">
+            <div class="thumb viewer-thumb viewer-thumb-surface-magnetism" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Surface Magnetism</div>
+          </a>
+          <a class="tile viewer-tile" href="./tag-along.html" data-viewer-title="Tag-Along">
+            <div class="thumb viewer-thumb viewer-thumb-tag-along" aria-hidden="true">
+              <span class="viewer-badge">3D</span>
+            </div>
+            <div class="tile-title">Tag-Along</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video tiles section (full-width) -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-heading">Videos</h2>
+      </div>
+
+      <div class="container">
+        <h3 class="subsection-heading">Core Concepts</h3>
+        <div class="tiles">
+          <a class="tile" href="https://youtu.be/KH-76aON11w" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/KH-76aON11w/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Volumetric 3D Objects</div>
+          </a>
+          <a class="tile" href="https://youtu.be/PYJIOErtLSY" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/PYJIOErtLSY/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Direct Interaction with a Fingertip Cursor</div>
+          </a>
+          <a class="tile" href="https://youtu.be/ByfHD005nbg" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/ByfHD005nbg/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Hand Ray Interaction</div>
+          </a>
+          <a class="tile" href="https://youtu.be/juBYXXnOk-g" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/juBYXXnOk-g/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Eye Gaze Interaction</div>
+          </a>
+          <a class="tile" href="https://youtu.be/OjG9zzNgm9I" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/OjG9zzNgm9I/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Head Gaze Interaction</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="subsection-heading">Interaction Patterns</h3>
+        <div class="tiles">
+          <a class="tile" href="https://youtu.be/WYj9Vxklq7s" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/WYj9Vxklq7s/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Spatial Object Manipulation with One or Two Hands, Near and Far</div>
+          </a>
+          <a class="tile" href="https://youtu.be/IHgTdMxwoTE" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/IHgTdMxwoTE/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Hand Menu</div>
+          </a>
+          <a class="tile" href="https://youtu.be/qBjdO6uB-SA" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/qBjdO6uB-SA/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Billboarding</div>
+          </a>
+          <a class="tile" href="https://youtu.be/e-jL7n-Mz1o" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/e-jL7n-Mz1o/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Surface Magnetism</div>
+          </a>
+          <a class="tile" href="https://youtu.be/vPERjXZVJ9M" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/vPERjXZVJ9M/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Spatial Mapping</div>
+          </a>
+          <a class="tile" href="https://youtu.be/XVl0SVJbn4w" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/XVl0SVJbn4w/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Spatial Mapping</div>
+          </a>
+          <a class="tile" href="https://youtu.be/j0TzfPWFF6M" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/j0TzfPWFF6M/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Scene Understanding</div>
+          </a>
+          <a class="tile" href="https://youtu.be/B51Dit8YHTw" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/B51Dit8YHTw/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Virtual Keyboard</div>
+          </a>
+          <a class="tile" href="https://youtu.be/7L1noF39bO4" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/7L1noF39bO4/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Tag-Along</div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+        <h3 class="subsection-heading">Reference Projects</h3>
+        <div class="tiles">
+          <a class="tile" href="https://youtu.be/L6dKh9ENsaY" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/L6dKh9ENsaY/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Introducing Cosmic XR</div>
+          </a>
+          <a class="tile" href="https://youtu.be/g7d-3kga-Bo" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/g7d-3kga-Bo/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Lighting Physical Surfaces with Scene Understanding</div>
+          </a>
+          <a class="tile" href="https://youtu.be/B-O4hh-0BRk" target="_blank" rel="noopener">
+            <div class="thumb" style="background-image: url('https://img.youtube.com/vi/B-O4hh-0BRk/hqdefault.jpg')" aria-hidden="true"></div>
+            <div class="tile-title">Interaction Techniques in Cosmic XR</div>
+          </a>
+        </div>
+      </div>
+
+    <div class="container">
+        <h2 class="section-heading">Useful Resources</h2>
+    </div>
+
+    <section class="grid">
+
+      <!-- Tools and Software -->
+      <article class="card">
+        <h2 class="card-title">Software</h2>
+        <p class="card-desc">Engines and development tools</p>
+        <ul class="link-list">
+          <li><a href="https://unity.com/" target="_blank" rel="noopener">Unity</a></li>
+          <li><a href="https://www.unrealengine.com/" target="_blank" rel="noopener">Unreal Engine</a></li>
+          <li><a href="https://developer.apple.com/augmented-reality/tools/" target="_blank" rel="noopener">Apple Xcode and Reality Composer Pro</a></li>
+          <li><a href="https://developer.android.com/develop/xr/get-started" target="_blank" rel="noopener">Google Android XR Development</a></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">SDK, Toolkit</h2>
+        <p class="card-desc">Interaction and UX toolkits for development engines</p>
+        <ul class="link-list">
+          <li><a href="https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/" target="_blank" rel="noopener">MRTK (Unity)</a></li>
+          <li><a href="https://developers.meta.com/horizon/documentation/unity/unity-isdk-interaction-sdk-overview/" target="_blank" rel="noopener">Meta XR Interaction SDK (Unity)</a></li>
+          <li><a href="https://developers.meta.com/horizon/documentation/unreal/unreal-isdk-overview/" target="_blank" rel="noopener">Meta XR Interaction SDK (Unreal Engine)</a></li>
+          <li><a href="https://developers.meta.com/horizon/develop/spatial-sdk" target="_blank" rel="noopener">Meta Spatial SDK (Android 2D Apps)</a></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Design Toolkits</h2>
+        <p class="card-desc">Resources for the design process</p>
+        <ul class="link-list">
+          <li><a href="https://www.figma.com/community/file/1509641173090552632" target="_blank" rel="noopener">Meta Horizon OS UI Set (Figma)</a></li>
+          <li><a href="https://www.figma.com/community/file/1253443272911187215/apple-design-resources-visionos" target="_blank" rel="noopener">Apple visionOS UI Kit (Figma)</a></li>
+          <li><a href="https://www.figma.com/community/file/1145959192595816999" target="_blank" rel="noopener">MRTK Figma Toolkit (Figma)</a></li>
+        </ul>
+      </article>
+
+      <!-- Official Platform Documentation -->
+      <article class="card">
+        <h2 class="card-title">Official Platform Design Guidelines</h2>
+        <p class="card-desc">References and guides from platform and hardware providers</p>
+        <ul class="link-list">
+          <li><a href="https://developers.meta.com/horizon/design/" target="_blank" rel="noopener">Meta Horizon OS</a></li>
+          <li><a href="https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos" target="_blank" rel="noopener">Apple visionOS</a></li>
+          <li><a href="https://developer.android.com/design/ui/xr" target="_blank" rel="noopener">Google Android XR</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/mixed-reality/" target="_blank" rel="noopener">Microsoft Mixed Reality</a></li>
+        </ul>
+      </article>
+
+      <!-- Author’s Website and Projects -->
+      <article class="card">
+        <h2 class="card-title">Author’s Website and Projects</h2>
+        <p class="card-desc">Personal projects and portfolio</p>
+        <ul class="link-list">
+          <li><a href="https://dongyoonpark.com/" target="_blank" rel="noopener">Website</a></li>
+          <li><a href="https://www.linkedin.com/in/cre8ivepark" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://mixedrealitynow.com" target="_blank" rel="noopener">Blog</a></li>
+          <li><a href="https://cosmicxr.brdystudios.com/" target="_blank" rel="noopener">Cosmic XR</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <p class="muted">© Dong Yoon Park | http://dongyoonpark.com</p>
+    </footer>
+  </main>
+
+  <!-- Video Player Modal -->
+  <div class="video-modal" id="videoModal">
+    <div class="video-modal-content">
+      <button class="video-modal-close" id="closeVideoBtn" aria-label="Close video">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="video-container">
+        <iframe id="videoPlayer" width="100%" height="100%" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="viewer-modal" id="viewerModal" aria-hidden="true">
+    <div class="viewer-modal-content">
+      <button class="viewer-modal-close" id="closeViewerBtn" aria-label="Close 3D viewer">×</button>
+      <iframe
+        id="viewerFrame"
+        src=""
+        title="Interactive 3D Demos"
+        allow="fullscreen"
+      ></iframe>
+    </div>
+  </div>
+
+  <script>
+    // Video player overlay functionality
+    const videoModal = document.getElementById('videoModal');
+    const videoPlayer = document.getElementById('videoPlayer');
+    const closeVideoBtn = document.getElementById('closeVideoBtn');
+    const videoTiles = document.querySelectorAll('.tile[href*="youtu.be"]');
+
+    videoTiles.forEach(tile => {
+      tile.addEventListener('click', (e) => {
+        e.preventDefault();
+        const youtubeUrl = tile.getAttribute('href');
+        const match = youtubeUrl.match(/youtu\.be\/([a-zA-Z0-9_-]{11})/);
+        if (!match) return;
+        const videoId = match[1];
+        const embedUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+        videoPlayer.src = embedUrl;
+        videoModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    closeVideoBtn.addEventListener('click', () => {
+      videoModal.classList.remove('active');
+      videoPlayer.src = '';
+      document.body.style.overflow = '';
+    });
+
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) {
+        videoModal.classList.remove('active');
+        videoPlayer.src = '';
+        document.body.style.overflow = '';
+      }
+    });
+
+    const viewerModal = document.getElementById('viewerModal');
+    const viewerFrame = document.getElementById('viewerFrame');
+    const closeViewerBtn = document.getElementById('closeViewerBtn');
+    const viewerTiles = document.querySelectorAll('.viewer-tile');
+
+    const closeViewer = () => {
+      viewerModal.classList.remove('active');
+      viewerModal.setAttribute('aria-hidden', 'true');
+      viewerFrame.src = '';
+      document.body.style.overflow = '';
+    };
+
+    viewerTiles.forEach(tile => {
+      tile.addEventListener('click', (e) => {
+        e.preventDefault();
+        viewerFrame.src = tile.href;
+        viewerModal.classList.add('active');
+        viewerModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    closeViewerBtn.addEventListener('click', closeViewer);
+    viewerModal.addEventListener('click', (e) => {
+      if (e.target === viewerModal) closeViewer();
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && videoModal.classList.contains('active')) {
+        videoModal.classList.remove('active');
+        videoPlayer.src = '';
+        document.body.style.overflow = '';
+      }
+      if (e.key === 'Escape' && viewerModal.classList.contains('active')) {
+        closeViewer();
+      }
+    });
+  </script>
+<script>document.querySelectorAll("[data-language]").forEach(link => link.addEventListener("click", () => { try { localStorage.setItem("spatial-language", link.dataset.language); } catch {} }));</script>
+</body>
+</html>
